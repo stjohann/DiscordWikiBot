@@ -1086,7 +1086,7 @@ namespace DiscordWikiBot
 			{
 				return $"[{text}]( {url} )";
 			}
-			return $"[{text}]( <{url}> )";
+			return $"[{text}](<{url}>)";
 		}
 
 		/// <summary>
