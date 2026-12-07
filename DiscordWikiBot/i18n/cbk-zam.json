@@ -82,7 +82,7 @@
 	"streaming-badvalue-in-title": "El parametro `--in-title` ta puede lang usa na stream de espacio de nombre.",
 	"streaming-badvalue-regex": "Hende valido el expresion regular `{0}` para na parametro `{1}`y hende anda. Favor compone con este y somete con el comando otra vez.",
 	"streaming-help-open": "Hace empeza con el reciente cambio de streaming na channel.",
-	"streaming-help-edit": "Edita maga parametro de un recent changes stream na channel.",
+	"streaming-help-edit": "Man edit-edit parametro del stream del maga cambio reciente na channel.",
 	"streaming-help-close": "Hace para con el reciente cambio de streaming na channel.",
 	"streaming-help-list": "Lista todo'l maga abierto streams na este server.",
 	"streaming-help-channel": "un channel que available na bot.",
