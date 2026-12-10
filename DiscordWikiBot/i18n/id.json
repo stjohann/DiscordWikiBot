@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"AF1011",
 			"Naufal06",
 			"Penyuwangi",
 			"Sonic Speedy",
@@ -25,6 +26,7 @@
 	"help-command-command": "perintah untuk memberikan bantuan.",
 	"configuring-status": "Tersambung dengan stopkontak.",
 	"configuring-status-streaming": "Tanggapan terbaru untuk siaran: {0} {0:menit} {1} {1:detik} yang lalu.",
+	"configuring-changed-answerBots": "Bot akan {yesno:answer|abaikan} pesan baru dari bot lain di server ini.",
 	"configuring-changed-domain": "Domain untuk siaran perubahan terbaru di peladen ini diubah menjadi **{0}**.",
 	"configuring-changed-lang": "Bahasa bot di peladen ini diubah menjadi **{0}**.",
 	"configuring-changed-translatewiki": "Laporan perubahan terbaru Translatewiki diaktifkan di channel {0} untuk bahasa **{1}**.",
@@ -40,6 +42,7 @@
 	"configuring-badvalue-lang": "Bot tidak mengenali masukan sebagai kode ISO 639 yang valid.",
 	"configuring-badvalue-wiki": "Botnya tidak bisa mendapatkan informasi API untuk wiki ini. Harus ada `{0}` di akhir URL Anda.",
 	"configuring-help-status": "Memeriksa apakah bot beroperasi.",
+	"configuring-help-answerBots": "Konfigurasikan apakah bot harus menjawab pesan dari bot lain.",
 	"configuring-help-domain": "Mengubah domain untuk perubahan terbaru yang disiarkan di peladen ini. Hanya dapat digunakan untuk proyek Wikimedia.",
 	"configuring-help-domain-value": "domain dari proyek Wikimedia (dengan format en.wikipedia.org). Gunakan `-` untuk menyetel ulang ke bawaan.",
 	"configuring-help-lang": "Mengubah bahasa bot di peladen ini.",
@@ -68,7 +71,7 @@
 	"streaming-list-nothing": ":ok: Tidak ada siaran yang terbuka di peladen ini.",
 	"streaming-list-stream": "**{1:Siaran|Siaran} {0}:**",
 	"streaming-key-bot": "termasuk suntingan bot",
-	"streaming-key-in-comment": "cari di komentar",
+	"streaming-key-in-comment": "ekspresi reguler untuk menyunting komentar",
 	"streaming-key-diff-length": "minimum panjang beda",
 	"streaming-key-minor": "termasuk suntingan kecil",
 	"streaming-key-namespace": "nomor ruang nama",
